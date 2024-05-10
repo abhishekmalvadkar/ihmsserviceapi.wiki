@@ -1,1 +1,1 @@
-Welcome to the ihmsserviceapi wiki!
+# Welcome to the IHMS wiki!
