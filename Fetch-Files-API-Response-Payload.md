@@ -1,4 +1,5 @@
-```yml
+## If files meta data available for given record id
+```json
 {
   "data": {
     "content": [
@@ -20,3 +21,18 @@
   "code": 200,
   "message": "Fetched Successfully"
 }
+```
+
+---
+
+## If files meta data not available for given record id
+```json
+{
+    "data": {
+        "content": []
+    },
+    "message": "No Files",
+    "success": true,
+    "code": 200
+}
+```
