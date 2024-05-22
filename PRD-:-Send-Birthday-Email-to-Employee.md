@@ -1,3 +1,5 @@
+### Functional Requirements
+
 - System should send birthday email to employees who has birthday at today
 - Other employees also should receive that birthday email so they will also known that who has birthday today
 - Birthday email should contain below things 
@@ -5,11 +7,11 @@
 - Happy birthday image
 
 ### Email template
-
+```yml
 Subject : Happy Birthday Abhishek
 
-To : birthday employee email<br>
-BCC : other all employee emails
+To : <birthday_employee_email>
+Bcc : <other_all_employee_emails>
 
 Email body : 
 
@@ -19,5 +21,6 @@ Wish you many happy returns of the day, Abhishek 🎉🎉
 
 <happy_birthday_image>
 
-Thanks & Regards,<br>
+Thanks & Regards,
 IHMS Team
+```
