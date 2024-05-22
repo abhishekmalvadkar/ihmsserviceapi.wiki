@@ -2,9 +2,11 @@
 
 - System should send birthday email to employees who has birthday at today
 - Other employees also should receive that birthday email so they will also known that who has birthday today
-- Birthday email should contain below things 
-- Birthday greetings message with employee name
-- Happy birthday image
+- Birthday email should contain below things : 
+```yml
+1. Birthday greetings message with employee name
+2. Happy birthday image
+```
 
 ### Email template
 ```yml
