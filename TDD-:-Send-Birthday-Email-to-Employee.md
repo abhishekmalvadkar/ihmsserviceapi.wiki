@@ -19,7 +19,7 @@
 
 ### Firebase Could Storage
 
-* Upload happy birthday image to firebase could storage and use public url of it in birthday email template in src attribute of img tag
+* Upload manually happy birthday image to firebase could storage and use public url of it in birthday email template in src attribute of img tag
 
 ### Frontend
 
