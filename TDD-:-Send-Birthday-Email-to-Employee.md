@@ -15,6 +15,7 @@
 * Set happy birthday image firebase could storage public url in email template
 * To complete this task in between 9 AM to 10 AM , use executor service with some thread pool size to do this process independently to achieve parallellasim 
 * Read thread pool size from yml file
+* When job starts, make entry in batch_job_status with IN-PROGRESS status and maintain its status in whole process, if completes make COMPLETED status, if failed then make ERROR status with remarks for failure
 
 ### Firebase Could Storage
 
