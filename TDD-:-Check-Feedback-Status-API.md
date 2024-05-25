@@ -1,6 +1,9 @@
 ### Service
 ihmsserviceapi
 
+### Http Method
+POST
+
 ### Endpoint URL
 
 ```yml
