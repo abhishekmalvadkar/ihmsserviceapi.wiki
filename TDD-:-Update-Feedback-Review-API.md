@@ -1,12 +1,14 @@
 ### Service
 ihmsserviceapi
 
-
 ### Endpoint URL
 
 ```yml
 /api/ihms/feedback/update-feedback-review
 ```
+
+### Http Method
+PATCH
 
 ### Request Payload
 [Request Payload](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/Update-Feedback-Review-API-Request-Payload)
