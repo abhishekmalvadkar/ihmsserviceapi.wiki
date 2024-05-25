@@ -1,4 +1,4 @@
-### URL
+### Endpoint URL
 
 ```yml
 /api/ihms/feedback/check-feedback-status
