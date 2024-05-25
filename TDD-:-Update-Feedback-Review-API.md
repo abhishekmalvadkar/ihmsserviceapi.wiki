@@ -19,6 +19,7 @@ PATCH
 
 ### Backend
 * After updating feedback review comment and status , send email to user who has created this feedback so he will know that someone reviewed his/her submitted feedback
+* Only admin can update feedback review
 * Email template should be like below 
 
 ### Email template
