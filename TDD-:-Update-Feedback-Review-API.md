@@ -34,7 +34,9 @@ Hi Abhishek,
 
 Your feedback has beed reviewed, please find reviewed details below :
 
-Feedback Id : <feedback_staus_id,>
+Feedback Id : <feedback_staus_id>
+
+Feedback Title : <feedback_title>
 
 Feedback Status : <feedback_status>
 
