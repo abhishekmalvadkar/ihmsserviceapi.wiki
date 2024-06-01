@@ -1,5 +1,5 @@
-| name  | type | null | PK | default | FK |
-| ------------- | ------------- | ---------- | ---------- | ---------- | ----------- |
+| name  | type | null | PK | default | FK | UK
+| ------------- | ------------- | ---------- | ---------- | ---------- | ----------- | ---------- |
 | id  | varchar(50)  | | YES |
 | batch_job_id | varchar(50) | not null | | | FK_batch_job_id
 | start_date_time  | datetime  | not null |
