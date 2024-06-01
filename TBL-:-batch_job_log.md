@@ -1,4 +1,4 @@
-| name  | type | null | PK | default | FK | UK
+| name  | type | null | PK | default | FK | unique |
 | ------------- | ------------- | ---------- | ---------- | ---------- | ----------- | ---------- |
 | id  | varchar(50)  | | YES |
 | batch_job_id | varchar(50) | not null | | | FK_batch_job_id
