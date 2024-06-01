@@ -1,8 +1,8 @@
-| name  | type | null | PK | default | FK |
-| ------------- | ------------- | ---------- | ---------- | ---------- | ----------- |
+| name  | type | null | PK | default | FK | unique |
+| ------------- | ------------- | ---------- | ---------- | ---------- | ----------- | ---------- |
 | id  | varchar(50)  | | YES |
-| name  | varchar(100)  | not null |
-| code | varchar(100) | not null |
+| name  | varchar(100)  | not null | | | | YES
+| code | varchar(100) | not null | | | | YES
 | description | varchar(500) | null |
 | delete_flag | bit(1) | not null | | 0 |
 | created_on | datetime | not null |
