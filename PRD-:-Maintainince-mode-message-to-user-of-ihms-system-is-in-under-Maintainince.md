@@ -1,4 +1,4 @@
-- User should be below message on sign with Google page if ihms website is under Maintainince 
+- User should see below message on sign with Google page if ihms website is under Maintainince 
   - We are in maintaince now , will back soon
 - This message should be configurable from database or backend itself 
 - if website is in under Maintainince then sign with Google button should not be visible 
