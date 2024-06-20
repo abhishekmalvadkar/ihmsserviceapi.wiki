@@ -2,3 +2,6 @@
   - We are in maintaince now , will back soon
 - This message should be configurable from database or backend itself 
 - if website is in under Maintainince then sign with Google button should not be visible 
+- This feature will help use in below cases
+  - If we are rolling out something then during rollout window user should not able to change something so we can do rollout without any issue
+  - It will be good indication to user that team is doing something let's wait for sometime 
