@@ -15,5 +15,6 @@
 - Any user can see videos in Training Video menu
 - Any user can view video
 - Any user can make comment on video
+- User can update or delete their comment and if comment is edited then it should show edited word just below it
 - Any user can see comments
 - Video should show view count as well
