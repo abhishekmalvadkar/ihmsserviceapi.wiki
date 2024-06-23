@@ -1,3 +1,5 @@
+### Response Body
+
 ```json
 {
   "data": {
@@ -23,3 +25,10 @@
   "message": "LoggedIn Successfully"
 }
 ```
+
+----
+
+### Response Header
+
+``` yml
+Authorization : <JWT_TOKEN>
