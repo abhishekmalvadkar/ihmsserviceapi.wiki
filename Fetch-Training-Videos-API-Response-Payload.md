@@ -13,7 +13,7 @@
         "videoId": "01HXG3VPFKKZBZ5134YBTPDPF",
         "videoTitle": "Into to C#",
         "thumbnailUrl" : "<bucket_public_url>",
-        "viewCount" : 0,
+        "viewCount" : 10,
         "videoCategory" : ".NET"
       }
     ]
