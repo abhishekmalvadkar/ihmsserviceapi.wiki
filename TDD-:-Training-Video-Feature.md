@@ -35,4 +35,4 @@ POST
 [Request Payload ](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/View-Training-Video-Request-Payload)
 
 ### Response Payload
-[Response Payload](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/Fetch-Training-Videos-API-Response-Payload)
+[Response Payload](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/View-Training-Video-API-Response-Payload)
