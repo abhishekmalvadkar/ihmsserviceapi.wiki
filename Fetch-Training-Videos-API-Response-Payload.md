@@ -26,7 +26,7 @@
 
 ------
 
-## If training videos data not available for given criteria
+## If training videos not available for given criteria
 ```json
 {
     "data": {
