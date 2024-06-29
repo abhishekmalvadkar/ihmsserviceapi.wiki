@@ -42,5 +42,5 @@ POST
 - When user click on video to watch it then call this API
 - In this API fetch data from training video meta data table
 - Create signed url based on path of video which is stored in training video meta data table
-- Update view count in training video table in asynchronous way
+- Update view count of this video in training video table in asynchronous way
 - Prepare response and send to frontend
