@@ -44,3 +44,10 @@ POST
 - Create signed url based on path of video which is stored in training video meta data table
 - Update view count of this video in training video table in asynchronous way
 - Prepare response and send to frontend
+
+--------
+
+### Database Design
+
+[training_video_category](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/TBL-:--training_video_category)
+[training_video_metadata](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/TBL-:-training_video_metadata)
