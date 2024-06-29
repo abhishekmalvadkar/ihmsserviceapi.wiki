@@ -3,6 +3,7 @@
 | id  | varchar(50)  | | YES |
 | title  | varchar(255)  | not null | | | |
 | description | varchar(500) | null |
+| view_count | bigint | null | | 0
 | thumbnail_url | varchar(1000) | not null | | | |
 | path | varchar(1000) | not null | | | |
 | category_id| bigint | not null | | | FK_training_video_category_id
