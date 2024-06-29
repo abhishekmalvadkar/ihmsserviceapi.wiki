@@ -23,3 +23,17 @@
   "message": "Fetched Successfully"
 }
 ```
+
+------
+
+## If training videos data not available for given criteria
+```json
+{
+    "data": {
+        "content": []
+    },
+    "message": "No Videos",
+    "success": true,
+    "code": 200
+}
+```
