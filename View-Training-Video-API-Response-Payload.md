@@ -5,8 +5,9 @@
       {
         "videoId": "01HXG3VPFKKZAZ5134YBTPDPF",
         "videoTitle": "Into to spring boot",
-        "VideoDescription": "Into to spring boot",
+        "videoDescription": "Into to spring boot",
         "thumbnailUrl" : "<bucket_public_url>",
+        "url" : "<signed_url>",
         "viewCount" : 0,
         "videoCategory" : "Java",
         "uploadedBy": "user full name",
@@ -16,8 +17,9 @@
       {
         "videoId": "01HXG3VPFKKZBZ5134YBTPDPF",
         "videoTitle": "Into to C#",
-        "VideoDescription": "Into to spring boot",
+        "videoDescription": "Into to spring boot",
         "thumbnailUrl" : "<bucket_public_url>",
+        "url" : "<signed_url>",
         "viewCount" : 10,
         "videoCategory" : ".NET",
         "uploadedBy": "user full name",
