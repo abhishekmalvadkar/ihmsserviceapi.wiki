@@ -16,6 +16,9 @@ POST
 ### Response Payload
 [Response Payload](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/Fetch-Training-Videos-API-Response-Payload)
 
+### Explanation 
+- Use spring data jpa specification to create dynamic query 
+
 
 ----------
 
@@ -43,6 +46,7 @@ POST
 - In this API fetch data from training video meta data table
 - Create signed url based on path of video which is stored in training video meta data table
 - Update view count of this video in training video table in asynchronous way
+- Update view count using SQL query means at db level not using JPA object level update to get consistency in count
 - Prepare response and send to frontend
 
 --------
