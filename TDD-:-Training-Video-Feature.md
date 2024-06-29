@@ -49,5 +49,5 @@ POST
 
 ### Database Design
 
-[training_video_category](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/TBL-:--training_video_category)
-[training_video_metadata](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/TBL-:-training_video_metadata)
+- [training_video_category](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/TBL-:--training_video_category)
+- [training_video_metadata](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/TBL-:-training_video_metadata)
