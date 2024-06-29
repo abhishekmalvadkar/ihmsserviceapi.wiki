@@ -9,12 +9,12 @@
       "metaData": {
         "trainingVideoDropdownOptions": [
           {
-            "id": "01HXG3VPFKKZAZ5134YBTPDPF",
-            "name": "Java"
+            "key": "01HXG3VPFKKZAZ5134YBTPDPF",
+            "value": "Java"
           },
           {
-            "id": "01HXG3VPHKKZAZ5134YBTPDPF",
-            "name": ".NET"
+            "key": "01HXG3VPHKKZAZ5134YBTPDPF",
+            "value": ".NET"
           }
         ]
       }
