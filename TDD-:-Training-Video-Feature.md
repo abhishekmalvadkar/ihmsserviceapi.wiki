@@ -36,3 +36,11 @@ POST
 
 ### Response Payload
 [Response Payload](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/View-Training-Video-API-Response-Payload)
+
+### Explanation
+
+- When user click on video to watch it then call this API
+- In this API fetch data from training video meta data table
+- Create signed url based on path of video which is stored in training video meta data table
+- Update view count in training video table in asynchronous way
+- Prepare response and send to frontend
