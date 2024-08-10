@@ -21,19 +21,19 @@
                    {
                       "id" : "01HXG3VQFKKZAZ5134DYBTPDPF",
                       "name" : "Overview",
-                      "route" : "/holiday/overview
+                      "route" : "/holiday/overview",
                       "children" : null
                    },
                     {
                       "id" : "01HXG3SPFKKZAZ5134DYBTPDPF",
                       "name" : "Add Holiday",
-                      "route" : "/holiday/add-holiday
+                      "route" : "/holiday/add-holiday",
                       "children" : null
                    },
                     {
                       "id" : "01HXGSVPFKKZAZ5134DYBTPDPF",
                       "name" : "Import Holidays",
-                      "route" : "/holiday/import-holidays
+                      "route" : "/holiday/import-holidays",
                       "children" : null
                    }
                ]
@@ -46,19 +46,19 @@
                    {
                       "id" : "01HXD3VPFKKZAZ5134DYBTPDPF",
                       "name" : "All Feedbacks",
-                      "route" : "/feedback/all-feedbacks
+                      "route" : "/feedback/all-feedbacks",
                       "children" : null
                    },
                     {
                       "id" : "01HXE3VPFKKZAZ5134DYBTPDPF",
                       "name" : "Give Feedback",
-                      "route" : "/feedback/give-feedback
+                      "route" : "/feedback/give-feedback",
                       "children" : null
                    },
                     {
                       "id" : "01HXG3HPFKKZAZ5134DYBTPDPF",
                       "name" : "Check Feedback Status",
-                      "route" : "/feedback/check-feedback-status
+                      "route" : "/feedback/check-feedback-status",
                       "children" : null
                    }
                ]
@@ -71,7 +71,7 @@
                    {
                       "id" : "01HXG8VPFKKZAZ5134DYBTPDPF",
                       "name" : "Overview",
-                      "route" : "/policy/overview
+                      "route" : "/policy/overview",
                       "children" : null
                    }
                ]
@@ -84,7 +84,7 @@
                    {
                       "id" : "01HXG3VPFKKZAZ5134DYBTPDPF",
                       "name" : "Videos",
-                      "route" : "/training/videos
+                      "route" : "/training/videos",
                       "children" : null
                    }
                ]
