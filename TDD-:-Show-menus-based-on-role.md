@@ -51,7 +51,7 @@ Create menu table with below menus hierarchy entries using parent_id and menu_or
 
 Add required entries in role_menu table
 
-[role_menu table design](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/TBL-:-role_menu]
+[role_menu table design](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/TBL-:-role_menu)
 
 
 ### Backend Changes
