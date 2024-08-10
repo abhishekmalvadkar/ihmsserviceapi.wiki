@@ -75,3 +75,5 @@ Use that menu and route in your primeNG menu bar.
 
 Create component for specific menu route.
 
+[Sign in API response](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/Sign-in-API-Response-Payload)
+
