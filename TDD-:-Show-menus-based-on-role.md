@@ -13,6 +13,8 @@ Create department table with below departments entries
 3) Infrastructure
 4) Account
 
+[department table design](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/TBL-:-department)
+
 Create role table with below roles enteries
 
 1) Associate HR - HR
@@ -26,6 +28,8 @@ Create role table with below roles enteries
 9) Head Account Manager - Account
 10) Associate IT Manager - Infrastructure
 11) Head IT Manager - Infrastructure
+
+[role table design](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/TBL-:-role)
 
 Create menu table with below menus hierarchy entries using parent_id and menu_order ( mentioned in below )
 
@@ -43,7 +47,11 @@ Create menu table with below menus hierarchy entries using parent_id and menu_or
 - Training : 5
   - Videos : 1
 
+[menu table design](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/TBL-:-menu)
+
 Add required entries in role_menu table
+
+[role_menu table design](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/TBL-:-role_menu]
 
 
 ### Backend Changes
