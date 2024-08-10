@@ -33,7 +33,7 @@ Create role table with below roles enteries
 9) Head Account Manager - Account
 10) Associate IT Manager - Infrastructure
 11) Head IT Manager - Infrastructure
-12) Admin
+12) Admin - Admin
 
 [role table design](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/TBL-:-role)
 
