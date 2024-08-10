@@ -3,6 +3,7 @@
 | id  | varchar(50)  | | YES |
 | name  | varchar(100)  | not null | | | | YES
 | code | varchar(100) | not null | | | | YES
+| route | varchar(1000) | null | | | |
 | description | varchar(500) | null |
 | parent_id | bigint | null |
 | menu_order | decimal(5,2) | not null |
