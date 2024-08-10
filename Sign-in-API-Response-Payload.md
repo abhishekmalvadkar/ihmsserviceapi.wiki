@@ -19,6 +19,9 @@
           }
          "Policy" : {
             "Overview" : {}
+         },
+         "Training" : {
+            "Videos" : {}
          }
       }
       "lastLoginTime": "2007-11-03T16:18:05Z",
