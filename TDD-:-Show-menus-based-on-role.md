@@ -59,3 +59,11 @@ recursion on menu list children and also
 Achive above mentioned order in response using 
 menu_order.
 
+### Frontend changes
+
+Take menus from sign in API response.
+
+Use that menu and route in your primeNG menu bar.
+
+Create component for specific menu route.
+
