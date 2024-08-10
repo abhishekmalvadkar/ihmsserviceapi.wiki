@@ -1,3 +1,7 @@
+### PRD
+
+[Menu Management PRD](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/PRD-:-Menu-management)
+
 ### Context
 
 We need to show menus on header part of
