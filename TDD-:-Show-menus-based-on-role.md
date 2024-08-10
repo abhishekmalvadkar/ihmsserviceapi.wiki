@@ -6,14 +6,14 @@ Role based access control.
 
 ### Database changes
 
-Create department table with below departments
+Create department table with below departments entries 
 
 1) HR
 2) Engineering
 3) Infrastructure
 4) Account
 
-Create role table with below roles
+Create role table with below roles enteries
 
 1) Associate HR - HR
 2) Head HR - HR
@@ -27,18 +27,18 @@ Create role table with below roles
 10) Associate IT Manager - Infrastructure
 11) Head IT Manager - Infrastructure
 
-Create menu table with below menus hierarchy
+Create menu table with below menus hierarchy entries using parent_id and menu_order ( mentioned in below )
 
-- Home
-- Holiday
-  - Overview
-  - Add Holiday
-  - Import Holidays
-- Feedback
-  - All Feedbacks
-  - Give Feedback 
-  - Check Feedback Status
-- Policy
-  - Overview
-- Training 
-  - Videos
+- Home : 1
+- Holiday : 2
+  - Overview : 1
+  - Add Holiday : 2
+  - Import Holidays : 3
+- Feedback : 3
+  - All Feedbacks : 1
+  - Give Feedback  : 2
+  - Check Feedback Status : 3
+- Policy : 4 
+  - Overview : 1
+- Training : 5
+  - Videos : 1
