@@ -55,6 +55,8 @@ Add required entries in role_menu table
 
 [role_menu table design](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/TBL-:-role_menu)
 
+[Role menus permission document](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/Doc-:-Role-menu-permissions)
+
 
 ### Backend Changes
 
