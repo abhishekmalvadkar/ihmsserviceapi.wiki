@@ -5,6 +5,18 @@
   "data": {
     "content": {
       "isFirstLogin": true,
+      "menus" : {
+          "Home" : {},
+          "Holiday" : {
+             "Overview" : {},
+             "Add Holiday" : {},
+             "Import Holidays" : {}
+          },
+          "Feedback" : {
+             "All Feedbacks" : {},
+             "Give Feedback " : {}
+          }
+      }
       "lastLoginTime": "2007-11-03T16:18:05Z",
       "metaData": {
         "trainingVideoDropdownOptions": [
