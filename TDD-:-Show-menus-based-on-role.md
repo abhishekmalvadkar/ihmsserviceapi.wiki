@@ -42,3 +42,20 @@ Create menu table with below menus hierarchy entries using parent_id and menu_or
   - Overview : 1
 - Training : 5
   - Videos : 1
+
+Add required entries in role_menu table
+
+
+### Backend Changes
+
+In /signin api response we need to send menus.
+
+Take role_id after authentication successfully
+in sign in API and fetch role menus list from
+role_menu table using role_id.
+
+Create required response for menus using
+recursion on menu list children and also
+Achive above mentioned order in response using 
+menu_order.
+
