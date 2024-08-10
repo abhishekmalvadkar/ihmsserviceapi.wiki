@@ -15,7 +15,7 @@
           "Feedback" : {
              "All Feedbacks" : {},
              "Give Feedback " : {},
-             "Check Feedback Status : {}
+             "Check Feedback Status" : {}
           }
          "Policy" : {
             "Overview" : {}
