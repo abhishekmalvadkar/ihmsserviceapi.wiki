@@ -1,4 +1,4 @@
-- Associate HR
+Associate HR
   - Home
   - Holiday
     - Holiday Overview
