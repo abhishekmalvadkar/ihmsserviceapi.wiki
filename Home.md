@@ -5,3 +5,4 @@
 * PRD = Product Requirement Document 
 * TDD = Technical Design Document
 * TBL = Table
+* Doc = Document
