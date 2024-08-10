@@ -12,6 +12,7 @@ Create department table with below departments entries
 2) Engineering
 3) Infrastructure
 4) Account
+5) Admin
 
 [department table design](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/TBL-:-department)
 
@@ -28,6 +29,7 @@ Create role table with below roles enteries
 9) Head Account Manager - Account
 10) Associate IT Manager - Infrastructure
 11) Head IT Manager - Infrastructure
+12) Admin
 
 [role table design](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/TBL-:-role)
 
