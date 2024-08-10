@@ -26,6 +26,21 @@ Head HR
   - Training
     - Videos
 
+Admin
+  - Home
+  - Holiday
+    - Holiday Overview
+    - Add Holiday
+    - Import Holidays
+  - Feedback
+    - All Feedbacks
+    - Give Feedback
+    - Check Feedback Status
+  - Policy
+    - Policy Overview
+  - Training
+    - Videos
+
 Software Engineer
   - Home
   - Holiday
