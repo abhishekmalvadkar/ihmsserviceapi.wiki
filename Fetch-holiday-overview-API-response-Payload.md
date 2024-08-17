@@ -12,7 +12,7 @@
              "type" : "checkbox",
              "confirm_need" : false,
              "editable" : false
-             "header_config_id" : "01HXG3VPFKKZAZ5134YBTPDPF"
+             "headerConfigId" : "01HXG3VPFKKZAZ5134YBTPDPF"
          },
          {
              "field" : "holidayStatusColor",
@@ -22,7 +22,7 @@
              "type" : "bgColor",
              "confirm_need" : false,
              "editable" : false
-             "header_config_id" : "01HXG3VPFKKZAZ5134YBTPDPF"
+             "headerConfigId" : "01HXG3VPFKKZAZ5134YBTPDPF"
          },
          {
              "field" : "holidayDate",
@@ -32,7 +32,7 @@
              "type" : "date",
              "confirm_need" : false,
              "editable" : false
-             "header_config_id" : "01HXG3VPFKKZAZ5134YBTPDPF"
+             "headerConfigId" : "01HXG3VPFKKZAZ5134YBTPDPF"
          },
          {
              "field" : "holidayTitle",
@@ -42,7 +42,7 @@
              "type" : "date",
              "confirm_need" : false,
              "editable" : false
-             "header_config_id" : "01HXE3VPFKKZAZ5134YBTPDPF"
+             "headerConfigId" : "01HXE3VPFKKZAZ5134YBTPDPF"
          },
          {
              "field" : "isOptional",
@@ -52,7 +52,7 @@
              "type" : "date",
              "confirm_need" : false,
              "editable" : false
-             "header_config_id" : "01HXE3VPFKKZAZ5134YBTPDPF"
+             "headerConfigId" : "01HXE3VPFKKZAZ5134YBTPDPF"
          },
          {
              "field" : "holidayStatus",
@@ -62,7 +62,7 @@
              "type" : "date",
              "confirm_need" : false,
              "editable" : false
-             "header_config_id" : "01HXE3VPFKKZAZ5134YBTPDPF"
+             "headerConfigId" : "01HXE3VPFKKZAZ5134YBTPDPF"
          },
          {
              "field" : "country",
@@ -72,7 +72,7 @@
              "type" : "date",
              "confirm_need" : false,
              "editable" : false
-             "header_config_id" : "01HXE3VPFKKZAZ5134YBTPDPF"
+             "headerConfigId" : "01HXE3VPFKKZAZ5134YBTPDPF"
          }
          
     ],
