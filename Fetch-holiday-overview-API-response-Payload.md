@@ -5,6 +5,26 @@
   "data": {
     "headers" : [
          {
+             "field" : null,
+             "displayName" : null
+             "sortable" : false,
+             "blankable" : false,
+             "type" : "checkbox",
+             "confirm_need" : false,
+             "editable" : false
+             "header_config_id" : "01HXG3VPFKKZAZ5134YBTPDPF"
+         },
+         {
+             "field" : "holidayStatusColor",
+             "displayName" : null
+             "sortable" : false,
+             "blankable" : false,
+             "type" : "bgColor",
+             "confirm_need" : false,
+             "editable" : false
+             "header_config_id" : "01HXG3VPFKKZAZ5134YBTPDPF"
+         },
+         {
              "field" : "holidayDate",
              "displayName" : "Holiday Date",
              "sortable" : true,
