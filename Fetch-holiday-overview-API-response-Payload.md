@@ -12,8 +12,49 @@
              "type" : "date",
              "confirm_need" : false,
              "editable" : false
-             "header_config_id" : "AGFJBFJBDDJVKKFF12374"
+             "header_config_id" : "01HXG3VPFKKZAZ5134YBTPDPF"
+         },
+         {
+             "field" : "holidayTitle",
+             "displayName" : "Title",
+             "sortable" : true,
+             "blankable" : false,
+             "type" : "date",
+             "confirm_need" : false,
+             "editable" : false
+             "header_config_id" : "01HXE3VPFKKZAZ5134YBTPDPF"
+         },
+         {
+             "field" : "isOptional",
+             "displayName" : "Is Optional",
+             "sortable" : true,
+             "blankable" : false,
+             "type" : "date",
+             "confirm_need" : false,
+             "editable" : false
+             "header_config_id" : "01HXE3VPFKKZAZ5134YBTPDPF"
+         },
+         {
+             "field" : "holidayStatus",
+             "displayName" : "Holiday Status",
+             "sortable" : true,
+             "blankable" : false,
+             "type" : "date",
+             "confirm_need" : false,
+             "editable" : false
+             "header_config_id" : "01HXE3VPFKKZAZ5134YBTPDPF"
+         },
+         {
+             "field" : "country",
+             "displayName" : "Country",
+             "sortable" : true,
+             "blankable" : false,
+             "type" : "date",
+             "confirm_need" : false,
+             "editable" : false
+             "header_config_id" : "01HXE3VPFKKZAZ5134YBTPDPF"
          }
+         
     ],
     "content": [
         {
