@@ -3,7 +3,18 @@
 ```json
 {
   "data": {
-    "headers" : []
+    "headers" : [
+         {
+             "field" : "holidayDate",
+             "display name : "Holiday Date",
+             "sortable" : true,
+             "blankable" : false,
+             "type" : "date",
+             "confirm_need" : false,
+             "editable" : false
+             "header_config_id" : "AGFJBFJBDDJVKKFF12374"
+         }
+    ],
     "content": [
         {
            "holidayDate" : "25 Mar 2024",
