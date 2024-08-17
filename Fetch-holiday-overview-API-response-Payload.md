@@ -6,7 +6,7 @@
     "headers" : [
          {
              "field" : "holidayDate",
-             "display name : "Holiday Date",
+             "displayName" : "Holiday Date",
              "sortable" : true,
              "blankable" : false,
              "type" : "date",
