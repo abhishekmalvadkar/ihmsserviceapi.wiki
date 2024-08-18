@@ -1,7 +1,7 @@
 ### Use case
 
 If menu is holiday overview then response will look like below
-Same for others will come based on menu.
+same for others will come based on menu.
 
 
 
