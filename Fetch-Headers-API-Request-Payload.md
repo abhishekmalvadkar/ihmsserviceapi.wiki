@@ -1,5 +1,5 @@
 ```yml
 {
-  "menuId" : "5"
+  "menuId" : 5
 }
 ```
