@@ -7,3 +7,4 @@
 * TBL = Table
 * DOC = Document
 * PR = Product Roadmap
+* TR = Technical Roadmap
