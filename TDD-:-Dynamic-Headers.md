@@ -36,7 +36,7 @@ POST
 
 Take menu id from request payload.
 
-Take role id which will come in header from JWT token.
+Take role id which will come in request header from JWT token.
 
 By using role id and menu id fetch header mapping list along
 with header config from header_mapping table.
