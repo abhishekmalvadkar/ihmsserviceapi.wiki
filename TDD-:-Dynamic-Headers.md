@@ -8,4 +8,27 @@ We need to design dynamic header implementation.
 
 [header_mapping table design](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/TBL-:-header_mapping)
 
+### Backend changes
+
+#### Service
+
+ihmsserviceapi
+
+#### Endpoint
+
+```yml
+/api/ihms/headers/fetch-headers
+```
+
+#### Http Method
+
+POST
+
+#### Request Payload
+
+[Fetch Headers API Request Payload](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/Fetch-Headers-API-Request-Payload)
+
+### Response Payload
+
+[Fetch Headers API Response Payload](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/Fetch-Headers-API-Response-Payload)
 
