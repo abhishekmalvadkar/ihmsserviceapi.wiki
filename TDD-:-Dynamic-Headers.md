@@ -32,3 +32,20 @@ POST
 
 [Fetch Headers API Response Payload](https://github.com/abhishekmalvadkar/ihmsserviceapi/wiki/Fetch-Headers-API-Response-Payload)
 
+#### Deep Dive
+
+Take menu id from request payload.
+
+Take role id which will come in header from JWT token.
+
+By using role id and menu id fetch header mapping list along
+with header config from header_mapping table.
+
+By using that fetched list, create above required fetch headers
+API response.
+
+### Frontend changes
+
+Create dynamic table component which will support headers and content
+which will come from backend.
+
