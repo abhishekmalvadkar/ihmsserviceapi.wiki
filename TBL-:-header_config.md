@@ -6,6 +6,7 @@
 | mapping_name | varchar(50) | not null |
 | mapping_column | varchar(50) | not null |
 | mapping_table | varchar(50) | not null |
+| sort_by | varchar(50) | null |
 | sortable | bit(1) | not null | | 0 |
 | confirm_need | bit(1) | not null | | 0 |
 | blankable | bit(1) | not null | | 0 |
