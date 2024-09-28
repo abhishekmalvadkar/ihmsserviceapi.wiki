@@ -9,4 +9,4 @@
 * PR = Product Roadmap
 * TR = Technical Roadmap
 
-[Batch service design](https://excalidraw.com/#json=4AHFupBZKj2Q1jcYlNtN1,CnC0pJnLEWWL0r1aJH0zOA)
+[Batch service design](https://excalidraw.com/#json=lCDmBYtgOy_Xz466J_mJM,2oUNUvcw82L7eweu0JjjOw)
