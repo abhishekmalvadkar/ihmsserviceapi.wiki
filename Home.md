@@ -11,4 +11,4 @@
 
 [Batch service design](https://excalidraw.com/#json=-m0FHRUdvt4WpufHEEiA0,TvlM2JjT6cue67yQAPGCkA)
 
-[Next Planning](https://excalidraw.com/#json=jSDjwbechCV6Xw5ycQbRm,M0HDfiecjwYfRP1tXNoMJw)
+[Next Planning](https://excalidraw.com/#json=n0WXGsoyIxdKVKB3glOOH,8YcVfRn6ZQxMm-XW4Hg6Gw)
